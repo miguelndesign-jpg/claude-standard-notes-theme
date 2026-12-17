@@ -1,6 +1,6 @@
 /*
- * Claude Warm — a Claude / Anthropic-inspired theme for Standard Notes
- * Palette: parchment, warm stone, espresso, and muted terracotta.
+ * Claude Warm Dark — a Claude / Anthropic-inspired dark theme for Standard Notes
+ * Palette: espresso, warm charcoal, stone, and softened terracotta.
  * Works through Standard Notes' documented theme CSS variables.
  */
 
@@ -19,112 +19,112 @@
   --sn-stylekit-sans-serif-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
   --sn-stylekit-monospace-font: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 
-  /* Core Claude-inspired palette */
-  --sn-stylekit-background-color: #F8F6F1;
-  --sn-stylekit-foreground-color: #292824;
-  --sn-stylekit-border-color: #E7E1D7;
-  --sn-stylekit-shadow-color: #CFC7BB;
+  /* Core Claude-inspired dark palette */
+  --sn-stylekit-background-color: #1F1D1A;
+  --sn-stylekit-foreground-color: #EDE8DF;
+  --sn-stylekit-border-color: #3A3630;
+  --sn-stylekit-shadow-color: #100F0D;
 
-  --sn-stylekit-contrast-background-color: #F0EDE6;
-  --sn-stylekit-contrast-foreground-color: #39362F;
-  --sn-stylekit-contrast-border-color: #DED7CC;
+  --sn-stylekit-contrast-background-color: #2A2723;
+  --sn-stylekit-contrast-foreground-color: #F0EDE6;
+  --sn-stylekit-contrast-border-color: #433D35;
 
-  --sn-stylekit-secondary-background-color: #F2EFE8;
-  --sn-stylekit-secondary-foreground-color: #514D45;
-  --sn-stylekit-secondary-border-color: #E5DED3;
-  --sn-stylekit-secondary-contrast-background-color: #E9E4DA;
-  --sn-stylekit-secondary-contrast-foreground-color: #39362F;
-  --sn-stylekit-secondary-contrast-border-color: #D7CFC3;
+  --sn-stylekit-secondary-background-color: #26231F;
+  --sn-stylekit-secondary-foreground-color: #BDB6AA;
+  --sn-stylekit-secondary-border-color: #3A352E;
+  --sn-stylekit-secondary-contrast-background-color: #332F29;
+  --sn-stylekit-secondary-contrast-foreground-color: #F0EDE6;
+  --sn-stylekit-secondary-contrast-border-color: #4A443B;
 
-  --sn-stylekit-editor-background-color: #FBFAF7;
-  --sn-stylekit-editor-foreground-color: #292824;
-  --sn-stylekit-paragraph-text-color: #454139;
+  --sn-stylekit-editor-background-color: #1B1916;
+  --sn-stylekit-editor-foreground-color: #EDE8DF;
+  --sn-stylekit-paragraph-text-color: #D6CFC3;
 
-  /* Muted terracotta accent */
-  --sn-stylekit-info-color: #C46F50;
-  --sn-stylekit-info-contrast-color: #FFFFFF;
-  --sn-stylekit-neutral-color: #928B80;
-  --sn-stylekit-neutral-contrast-color: #FFFFFF;
+  /* Muted terracotta accent, lifted slightly for dark surfaces */
+  --sn-stylekit-info-color: #D57B5B;
+  --sn-stylekit-info-contrast-color: #1B1916;
+  --sn-stylekit-neutral-color: #8A8378;
+  --sn-stylekit-neutral-contrast-color: #1B1916;
 
   /* Status colors */
-  --sn-stylekit-success-color: #66836A;
-  --sn-stylekit-success-contrast-color: #FFFFFF;
-  --sn-stylekit-warning-color: #B98542;
-  --sn-stylekit-warning-contrast-color: #FFFFFF;
-  --sn-stylekit-danger-color: #B95F53;
-  --sn-stylekit-danger-contrast-color: #FFFFFF;
+  --sn-stylekit-success-color: #7FA386;
+  --sn-stylekit-success-contrast-color: #1B1916;
+  --sn-stylekit-warning-color: #D19E55;
+  --sn-stylekit-warning-contrast-color: #1B1916;
+  --sn-stylekit-danger-color: #D7786A;
+  --sn-stylekit-danger-contrast-color: #1B1916;
 
   /* Inputs, selection, and scrollbars */
-  --sn-stylekit-input-placeholder-color: #A49D92;
-  --sn-stylekit-input-border-color: #DED8CE;
-  --sn-stylekit-scrollbar-thumb-color: #D4CDC2;
-  --sn-stylekit-scrollbar-track-border-color: #EDE8E0;
+  --sn-stylekit-input-placeholder-color: #7A7368;
+  --sn-stylekit-input-border-color: #4A443B;
+  --sn-stylekit-scrollbar-thumb-color: #4A443B;
+  --sn-stylekit-scrollbar-track-border-color: #2E2A25;
   --sn-stylekit-general-border-radius: 7px;
 
   /* Greys */
-  --sn-stylekit-grey-1: #777168;
-  --sn-stylekit-grey-2: #A9A297;
-  --sn-stylekit-grey-3: #D6D0C6;
-  --sn-stylekit-grey-4: #E5E0D7;
-  --sn-stylekit-grey-4-opacity-variant: #A9A2973D;
-  --sn-stylekit-grey-5: #F0EDE6;
-  --sn-stylekit-grey-6: #E2DDD3;
+  --sn-stylekit-grey-1: #B3ACA0;
+  --sn-stylekit-grey-2: #7F786D;
+  --sn-stylekit-grey-3: #534D44;
+  --sn-stylekit-grey-4: #3E3932;
+  --sn-stylekit-grey-4-opacity-variant: #7F786D3D;
+  --sn-stylekit-grey-5: #2A2723;
+  --sn-stylekit-grey-6: #36322C;
 
   /* Accessory colors */
-  --sn-stylekit-accessory-tint-color-1: #C46F50;
-  --sn-stylekit-accessory-tint-color-2: #A66D69;
-  --sn-stylekit-accessory-tint-color-3: #C49A55;
-  --sn-stylekit-accessory-tint-color-4: #887A9B;
-  --sn-stylekit-accessory-tint-color-5: #718875;
-  --sn-stylekit-accessory-tint-color-6: #B9856A;
+  --sn-stylekit-accessory-tint-color-1: #D57B5B;
+  --sn-stylekit-accessory-tint-color-2: #B98A86;
+  --sn-stylekit-accessory-tint-color-3: #D8AD6E;
+  --sn-stylekit-accessory-tint-color-4: #A397B5;
+  --sn-stylekit-accessory-tint-color-5: #8FA691;
+  --sn-stylekit-accessory-tint-color-6: #CC9579;
 
   /* Application surfaces */
-  --modal-background-color: #FBFAF7;
-  --editor-header-bar-background-color: #FBFAF7;
-  --editor-background-color: #FBFAF7;
-  --editor-foreground-color: #292824;
-  --editor-title-bar-border-bottom-color: #E7E1D7;
-  --editor-title-input-color: #292824;
-  --editor-pane-background-color: #FBFAF7;
-  --editor-pane-editor-background-color: #FBFAF7;
-  --editor-pane-editor-foreground-color: #292824;
-  --editor-pane-component-stack-item-background-color: #F2EFE8;
+  --modal-background-color: #1F1D1A;
+  --editor-header-bar-background-color: #1F1D1A;
+  --editor-background-color: #1B1916;
+  --editor-foreground-color: #EDE8DF;
+  --editor-title-bar-border-bottom-color: #3A3630;
+  --editor-title-input-color: #EDE8DF;
+  --editor-pane-background-color: #1B1916;
+  --editor-pane-editor-background-color: #1B1916;
+  --editor-pane-editor-foreground-color: #EDE8DF;
+  --editor-pane-component-stack-item-background-color: #26231F;
 
-  --text-selection-color: #FFFFFF;
-  --text-selection-background-color: #C46F50;
+  --text-selection-color: #1B1916;
+  --text-selection-background-color: #D57B5B;
 
-  --items-column-background-color: #F8F6F1;
-  --items-column-items-background-color: #F8F6F1;
-  --items-column-border-left-color: #E7E1D7;
-  --items-column-border-right-color: #E7E1D7;
-  --items-column-search-background-color: #F0EDE6;
-  --item-cell-selected-background-color: #EEE7DD;
-  --item-cell-selected-border-left-color: #C46F50;
+  --items-column-background-color: #1F1D1A;
+  --items-column-items-background-color: #1F1D1A;
+  --items-column-border-left-color: #3A3630;
+  --items-column-border-right-color: #3A3630;
+  --items-column-search-background-color: #2A2723;
+  --item-cell-selected-background-color: #35302A;
+  --item-cell-selected-border-left-color: #D57B5B;
 
-  --navigation-column-background-color: #F2EFE8;
-  --navigation-section-title-color: #827B70;
-  --navigation-item-text-color: #514D45;
-  --navigation-item-count-color: #928B80;
-  --navigation-item-selected-background-color: #E9E2D8;
+  --navigation-column-background-color: #26231F;
+  --navigation-section-title-color: #9C958A;
+  --navigation-item-text-color: #BDB6AA;
+  --navigation-item-count-color: #8A8378;
+  --navigation-item-selected-background-color: #3A332C;
 
-  --preferences-navigation-icon-color: #928B80;
-  --preferences-navigation-selected-background-color: #F0E2D9;
-  --dropdown-menu-radio-button-inactive-color: #A9A297;
-  --panel-resizer-background-color: #E9E4DA;
-  --link-element-color: #B86143;
+  --preferences-navigation-icon-color: #8A8378;
+  --preferences-navigation-selected-background-color: #3B2E27;
+  --dropdown-menu-radio-button-inactive-color: #7F786D;
+  --panel-resizer-background-color: #332F29;
+  --link-element-color: #E08A69;
 }
 
 /* Keep the reading and writing surface softly separated from the app chrome. */
 ::selection {
-  color: #FFFFFF;
-  background: #C46F50;
+  color: #1B1916;
+  background: #D57B5B;
 }
 
 a {
-  color: #B86143;
+  color: #E08A69;
 }
 
 /* A restrained focus ring that uses the same terracotta accent. */
 :focus-visible {
-  outline-color: #C46F50;
+  outline-color: #D57B5B;
 }
