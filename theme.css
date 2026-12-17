@@ -107,7 +107,7 @@
   --navigation-item-count-color: #8A8378;
   --navigation-item-selected-background-color: #2A2723;
 
-  --preferences-navigation-icon-color: #615C54;
+  --preferences-navigation-icon-color: #534F48;
   --preferences-navigation-selected-background-color: #3B2E27;
   --dropdown-menu-radio-button-inactive-color: #7F786D;
   --panel-resizer-background-color: #332F29;
@@ -115,10 +115,13 @@
 }
 
 /* Selected note text in the notes list */
-.item-cell.selected .title,
-.item-cell.selected .text,
-.item-cell.selected {
-  color: #cd7359;
+.item-cell.selected,
+.item-cell.selected *,
+.item.selected,
+.item.selected *,
+#items-column .selected,
+#items-column .selected * {
+  color: #cd7359 !important;
 }
 
 /* Keep the reading and writing surface softly separated from the app chrome. */
