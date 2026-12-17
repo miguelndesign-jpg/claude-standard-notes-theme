@@ -3,10 +3,10 @@
   "name": "Claude Warm",
   "content_type": "SN|Theme",
   "area": "themes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A warm, minimal Claude-inspired theme for Standard Notes, with parchment surfaces and muted terracotta accents.",
-  "url": "https://miguelndesign-jpg.github.io/claude-standard-notes-theme/theme.css",
-  "latest_url": "https://miguelndesign-jpg.github.io/claude-standard-notes-theme/ext.json",
+  "url": "https://raw.githubusercontent.com/miguelndesign-jpg/claude-standard-notes-theme/main/theme.css",
+  "latest_url": "https://raw.githubusercontent.com/miguelndesign-jpg/claude-standard-notes-theme/main/ext.json",
   "download_url": "https://github.com/miguelndesign-jpg/claude-standard-notes-theme/archive/refs/heads/main.zip",
   "dock_icon": {
     "type": "circle",
