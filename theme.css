@@ -37,8 +37,8 @@
   --sn-stylekit-secondary-contrast-border-color: #4A443B;
 
   --sn-stylekit-editor-background-color: #1B1916;
-  --sn-stylekit-editor-foreground-color: #EDE8DF;
-  --sn-stylekit-paragraph-text-color: #D6CFC3;
+  --sn-stylekit-editor-foreground-color: #C9C2B6;
+  --sn-stylekit-paragraph-text-color: #BDB6AA;
 
   /* Muted terracotta accent, lifted slightly for dark surfaces */
   --sn-stylekit-info-color: #D57B5B;
@@ -82,12 +82,12 @@
   --modal-background-color: #1F1D1A;
   --editor-header-bar-background-color: #1F1D1A;
   --editor-background-color: #1B1916;
-  --editor-foreground-color: #EDE8DF;
+  --editor-foreground-color: #C9C2B6;
   --editor-title-bar-border-bottom-color: #3A3630;
   --editor-title-input-color: #EDE8DF;
   --editor-pane-background-color: #1B1916;
   --editor-pane-editor-background-color: #1B1916;
-  --editor-pane-editor-foreground-color: #EDE8DF;
+  --editor-pane-editor-foreground-color: #C9C2B6;
   --editor-pane-component-stack-item-background-color: #26231F;
 
   --text-selection-color: #1B1916;
@@ -101,11 +101,11 @@
   --item-cell-selected-background-color: #35302A;
   --item-cell-selected-border-left-color: #D57B5B;
 
-  --navigation-column-background-color: #26231F;
+  --navigation-column-background-color: #1B1916;
   --navigation-section-title-color: #9C958A;
   --navigation-item-text-color: #BDB6AA;
   --navigation-item-count-color: #8A8378;
-  --navigation-item-selected-background-color: #3A332C;
+  --navigation-item-selected-background-color: #2A2723;
 
   --preferences-navigation-icon-color: #8A8378;
   --preferences-navigation-selected-background-color: #3B2E27;
