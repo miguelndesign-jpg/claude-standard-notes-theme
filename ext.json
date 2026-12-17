@@ -5,9 +5,9 @@
   "area": "themes",
   "version": "1.0.0",
   "description": "A warm, minimal Claude-inspired theme for Standard Notes, with parchment surfaces and muted terracotta accents.",
-  "url": "https://YOUR-GITHUB-USERNAME.github.io/claude-standard-notes-theme/theme.css",
-  "latest_url": "https://YOUR-GITHUB-USERNAME.github.io/claude-standard-notes-theme/ext.json",
-  "download_url": "https://github.com/YOUR-GITHUB-USERNAME/claude-standard-notes-theme/archive/refs/heads/main.zip",
+  "url": "https://miguelndesign-jpg.github.io/claude-standard-notes-theme/theme.css",
+  "latest_url": "https://miguelndesign-jpg.github.io/claude-standard-notes-theme/ext.json",
+  "download_url": "https://github.com/miguelndesign-jpg/claude-standard-notes-theme/archive/refs/heads/main.zip",
   "dock_icon": {
     "type": "circle",
     "background_color": "#C46F50",
